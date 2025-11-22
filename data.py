@@ -2,13 +2,13 @@ class Users:
     user_header = {
         'name': 'Сергей',
         'last_name': 'Петрович',
-        'address': 'улица Московская',
-        'phone': '+75634565512',
-        'comment': 'Не звонить'
+        'address': 'улица Кировская',
+        'phone': '+75434565512',
+        'comment': 'Не звоните'
     }
 
     user_main = {
-        'name': 'Сергей',
+        'name': 'Иван',
         'last_name': 'Петрович',
         'address': 'улица Московская',
         'phone': '85634565512',
